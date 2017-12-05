@@ -42,7 +42,7 @@ STEP 4: To input a player’s answer, the player will use switches 13 through 0 
 NOTES: 
 -	If a player loses all 3 lives before completing the game, the player must reset the game and restart from level 1.
 -	Levels 1-10 
-* * decimal numbers to be converted to binary
+  * decimal numbers to be converted to binary
 -	Levels 11-20 are hexadecimal numbers to be converted to binary
 -	Levels 21-30 are octal numbers to be converted to binary
 -	If a player chooses to practice particular number system conversions, pressing key 4 on the FPGA board will jump 
