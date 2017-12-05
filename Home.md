@@ -15,7 +15,8 @@ Our project is coded in VHDL and is a finite state machine with 37 distinct stat
 The state machine and counters used in our VHDL code are our original work, and we adapted this original code into a piece of code written by Gerry O'Brien, who's original purpose was to display 4 distinct LCD messages dependent on 2:4 decoder input switches. Although our final code involves a highly modified version, it originates in Mr. O'Brien's code. The code, highlighted for code that is not our IP, can be found in another file in this Github repository.
 Explain your design - Include a top level block diagram
 Separate hardware blocks into different sections (or pages)
-Contributions
+
+## Contributions
 Tyler's and I's project was written in tandem, in bi-weekly meetings on campus. In total, we contributed 60 hours to the project design and implementation. Tyler and I shared the responsibility of code troubleshooting and research. Tyler had the main role of writing the code, while I was responsible for gameplay design and layout, and we shared the more tedious code-writing. Of course, Gerry O'Brien contributed to our code as well by writing the LCD function source code used in our project.
 
 
@@ -23,17 +24,23 @@ Tyler's and I's project was written in tandem, in bi-weekly meetings on campus. 
 
 
 Names: Have a separate section (or page) for each group member and clearly explain your contribution to the project
-Known Issues (if any)
+
+
+## Known Issues (if any)
 Issues: We encountered multiple bugs in our code, some more persistent than others. We successfully isolated all but one bug. We had an issue in our state machine, that would revert to a null state due
 Possible Solutions: For each of the issues, try to identify a possible solution
-Intellectual Property
+
+## Intellectual Property
 IP: What is your IP in all of your code? Highlight the code that you have written from scratch
 Merits: Identify code/help you received from another student in the class. Mention the student's first and last name. 
-Conclusion
+
+## Conclusion
 In conclusion, our project BINVERTER! required a lot of time, effort, and research to complete. We iterated this project through multiple iterations, altering code structure and cycling outputs to achieve the final version. The original version of the game used the hex outputs on the board, and wasn't capable of generating words. Our final version uses the LCD integrated into the FPGA to display level states as well as instructions and game specifications.
-References
+
+## References
 Include any and all references to code you have used from online, and any links that you may have referenced through the project
 BINVERTER!
+
 Instruction Sheet
 	Hello, and welcome to BINVERTER! The exciting and challenging game where you must convert numbers from decimal, hexadecimal, and octal into binary… OR DIE!!
 
