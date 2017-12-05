@@ -17,6 +17,11 @@ Explain your design - Include a top level block diagram
 Separate hardware blocks into different sections (or pages)
 Contributions
 Tyler's and I's project was written in tandem, in bi-weekly meetings on campus. In total, we contributed 60 hours to the project design and implementation. Tyler and I shared the responsibility of code troubleshooting and research. Tyler had the main role of writing the code, while I was responsible for gameplay design and layout, and we shared the more tedious code-writing. Of course, Gerry O'Brien contributed to our code as well by writing the LCD function source code used in our project.
+
+
+
+
+
 Names: Have a separate section (or page) for each group member and clearly explain your contribution to the project
 Known Issues (if any)
 Issues: We encountered multiple bugs in our code, some more persistent than others. We successfully isolated all but one bug. We had an issue in our state machine, that would revert to a null state due
