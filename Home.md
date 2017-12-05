@@ -1,4 +1,4 @@
-**Welcome to the Binverter wiki!**
+# **Welcome to the Binverter wiki!**
 
 Introduction
  Our project "BINVERTER" is a learning game written in VHDL and implemented on an Altera Cyclone IV FPGA board. The object of the game is to advance through 30 levels, manually converting numbers from decimal, hexadecimal, and octal number systems to binary.There are 10 levels assigned to each decimal, hexadecimal, and octal number systems. The player is given three lives at the game's beginning, and loses a life if an incorrectly converted number is entered. If a player loses all three lives before completing level 30, they lose the game and must restart at level 1. 
