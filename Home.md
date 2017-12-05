@@ -38,22 +38,6 @@ Merits: Identify code/help you received from another student in the class. Menti
 In conclusion, our project BINVERTER! required a lot of time, effort, and research to complete. We iterated this project through multiple iterations, altering code structure and cycling outputs to achieve the final version. The original version of the game used the hex outputs on the board, and wasn't capable of generating words. Our final version uses the LCD integrated into the FPGA to display level states as well as instructions and game specifications.
 
 ## References
-Include any and all references to code you have used from online, and any links that you may have referenced through the project
-BINVERTER!
-
-Instruction Sheet
-	Hello, and welcome to BINVERTER! The exciting and challenging game where you must convert numbers from decimal, hexadecimal, and octal into binary… OR DIE!!
-
-After programming your Altera Cyclone IV FPGA board with your copy of Binverter, follow these steps to play:
-
-STEP 1: Ensure that switch 17 is in the up position, to enable the read/write function of the LCD.
-STEP 2: At this junction, the screen should appear as in the figure below:
- 
-Flip switch 15 to enter level 1 of the game.
-STEP 3: After entering the game, a screen will display the current level, how many lives are left, number system, and number to be converted. 
- 
-In the figure above, the player is on level 1, has 3 lives, and has to convert from a decimal number system 1 to a binary number system 01.
-STEP 4: To input a player’s answer, the player will use switches 13 through 0 to enter binary bits. If the switch is in the up position, the games reads a “1” for that bit, and a “0” if the switch is in the down position. Once the player has entered their binary number using switches 13 through 0, the answer is entered into the game by pressing switch 14 up, then down quickly. If the entered answer is correct, the player will move on to the next level. If the entered answer is incorrect, the player will returned to the failed level to try again, and will lose one life.
 
 ## Notes: 
 -	If a player loses all 3 lives before completing the game, the player must reset the game and restart from level 1.
