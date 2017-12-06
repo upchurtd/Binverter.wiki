@@ -44,6 +44,7 @@ In conclusion, our project BINVERTER! required a lot of time, effort, and resear
 ## References
 Referenced a forum to troubleshoot FSM null states
 - gszakacs. (2011, 09 09). Bad reset behaviour with One-Hot encoded FSM's. Retrieved from Xilinx: https://forums.xilinx.com/t5/Synthesis/Bad-reset-behaviour-with-One-Hot-encoded-FSM-s/td-p/176430
+
 Referenced Gerry O'Brien's work for entire working of LCD Display
 - O'Brien, G. (2015, 03 26). Gerry's LCD Display related Projects. Retrieved from Digital-Circuity.com: http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
 
