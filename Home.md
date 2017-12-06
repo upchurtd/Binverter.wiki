@@ -13,8 +13,8 @@ Our project is coded in VHDL and is a finite state machine with 37 distinct stat
 
 The state machine and counters used in our VHDL code are our original work, and we adapted this original code into a piece of code written by Gerry O'Brien, whose original purpose was to display distinct LCD messages dependent on combinational logic with switches. Although our final code involves a highly modified version, we originally took the code from his website. We have included in our final repository a copy of our code, with highlighted sections indicating which pieces are our intellectual property, and which are Mr. O'Brien's.
 
-**Explain your design - Include a top level block diagram**
-**Separate hardware blocks into different sections (or pages)**
+We have included a general representation of this design as a block diagram, which can be found within this git repository. We have included a link below. Note that the design is not all-encompassing, meaning that we only included entities relative to the core game, and we excluded the parts of the FSM related to LCD read/write operations. As well, we have chosen to leave out the inputs/outputs of each state and transition to make the diagram easier to read.
+- https://github.com/upchurtd/Binverter/blob/master/Binverter/Binverter%20Block%20Diagram.pdf
 
 ## Contributions
 We worked as a team throughout the entirety of the project, with meetings on campus twice a week. In total, we contributed 60 hours to the project design and implementation. We shared the responsibility of code troubleshooting and research. Tyler had the main role of writing the code, while Evan was responsible for gameplay design and layout, and we shared the more tedious code-writing. Of course, Gerry O'Brien contributed to our code as well by writing the LCD function source code used in our project.
