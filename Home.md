@@ -5,7 +5,7 @@ Our project "BINVERTER" is a learning game written in VHDL and implemented on an
 
 To implement this game, we wrote code for a finite state machine with 37 distinct states. Inputs for playing include switches 0 through 13 (representing 14 binary bits to use for conversion), switch 14 for entering the input response, switch 15 for entering the game from the reset state, switch 16 for resetting the game to the reset state, and switch 17 for enabling the LCD display. Game outputs are displayed on the FPGA, using the integrated LCD monitor and colored LEDs.
 
-A detailed set of instructions for playing the game can be found in the Appendix. 
+A detailed set of instructions for playing the game can be found in the Appendix at the end of this page 
 
 
 60+ hours of labor in total
@@ -48,6 +48,8 @@ Referenced a forum to troubleshoot FSM null states
 Referenced Gerry O'Brien's work for entire working of LCD Display
 - O'Brien, G. (2015, 03 26). Gerry's LCD Display related Projects. Retrieved from Digital-Circuity.com: http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
 
+## Appendix
+https://github.com/upchurtd/Binverter/blob/master/BINVERTER%20instructions.docx
 
 
 
