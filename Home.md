@@ -39,7 +39,7 @@ https://github.com/upchurtd/Binverter/blob/master/Binverter/Binverter%20Intellec
 
 
 ## Conclusion
-In conclusion, our project BINVERTER! required a lot of time, effort, and research to complete. We iterated this project through multiple iterations, altering code structure and cycling outputs to achieve the final version. The original version of the game used the hex outputs on the board, and wasn't capable of generating words. Our final version uses the LCD integrated into the FPGA to display level states as well as instructions and game specifications.
+In conclusion, our project BINVERTER! required a lot of time, effort, and research to complete. We used an iterative approach to this project, where we first implemented a general architecture and improved upon it to achieve the finished product. The original version of the game used 7-segment displays to communicate information to the user, and we were not capable of generating messages. Our final version uses the LCD integrated into the FPGA to display level states as well as instructions, game specifications, and other miscellaneous messages.
 
 ## References
 Referenced a forum to troubleshoot FSM null states
