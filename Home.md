@@ -26,11 +26,9 @@ We worked as a team throughout the entirety of the project, with meetings on cam
   - At times, our FSM would revert to a state outside of our defined domain of states. After checking multiple different possibilities, we were finally able to determine that this issue was being caused by our current level flag taking on values outside of the specified domain of [1,30]. In order to fix this error, we initialized the current level flag in a similar fashion to our FSM, instead of as an integer, as we had it before. This allowed us to isolate this issue to a bugged state instead of having the FSM flash null values onto the LCD.
 
 - Unsolved Issues
-  - blah
-
-
-Issues: We encountered multiple bugs in our code, some more persistent than others. We successfully isolated all but one bug. We had an issue in our state machine, that would revert to a null state due
-Possible Solutions: For each of the issues, try to identify a possible solution
+  - We have one recurring bug in our code that we believe is related to inherent issues with default asynchronous resets on the FSM, as detailed by a user on the forum "Xilinx.com". We have several asynchronous aspects to our design, such as the FSM changing states based on flipping a switch to enter a user's binary conversion guess. 
+    - Possible Solutions
+      - One possible way we have determined we could solve this issue if we understood it more is to utilize flip flops in order to store the state of the enter guess switch. That way, we could have the machine check for an entered guess every one or two seconds, instead of constantly waiting for the switch to be flipped. This would allow us to get rid of the asynchronous aspect of the design, and hopefully stop the program from moving into a null state where the only remedy is to reset the entire game.
 
 ## Intellectual Property
 IP: What is your IP in all of your code? Highlight the code that you have written from scratch
