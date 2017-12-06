@@ -1,4 +1,5 @@
 ## Shared Contributions
-As previously mentioned,
+As previously mentioned, Evan and I worked on this project at the same time, all the time. There was a complete understanding and sense of commitment to the project on both of our parts. Evan set us a schedule at the beginning of the project to meet at certain times of the week (on Mondays and Thursdays) and we stuck to it, and even added additional meeting times as necessary. Evan got our initial LCD screen working, and then we both worked together to incorporate our FSM into that design.
 
 ## Individual Contributions
+For Evan and I, it was easiest to have one person be the "designated driver" of the project, meaning one of us sat at the computer and did the typing the whole time. I was nominated as this driver because I have software coding experience, which was an asset to our VHDL-writing efforts in Quartus. I brought my knowledge of software programming to the table, and I utilized boolean flags and other data types to properly store information about what level the user is currently on, and to get the lights to flash properly, and with the proper delays. I also created our GitHub repository and uploaded all of the versions of our code to our repository at the end of the process.
