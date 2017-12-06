@@ -20,14 +20,15 @@ The state machine and counters used in our VHDL code are our original work, and 
 ## Contributions
 We worked as a team throughout the entirety of the project, with meetings on campus twice a week. In total, we contributed 60 hours to the project design and implementation. We shared the responsibility of code troubleshooting and research. Tyler had the main role of writing the code, while Evan was responsible for gameplay design and layout, and we shared the more tedious code-writing. Of course, Gerry O'Brien contributed to our code as well by writing the LCD function source code used in our project.
 
+## Known Issues
+- Solved Issues
+  - At one point in the project, if the user were to enter an incorrect guess, they would be taken to a fail state where the machine would decrease their number of lives by one. The FSM reads the program at such a high rate that it would immediately deduct all the lives simultaneously (while it was supposed to be waiting for a 10 second delay of light flashing) and it would falsely take the user to the final loss state. We fixed this error by adding an intermediate loss state in our machine whose sole purpose was to decrease the number of lives by one, and then transition to the actual fail state where the machine would wait for 10 seconds and continuously flash the red failure lights.
+  - At times, our FSM would revert to a state outside of our defined domain of states. After checking multiple different possibilities, we were finally able to determine that this issue was being caused by our current level flag taking on values outside of the specified domain of [1,30]. In order to fix this error, we initialized the current level flag in a similar fashion to our FSM, instead of as an integer, as we had it before. This allowed us to isolate this issue to a bugged state instead of having the FSM flash null values onto the LCD.
+
+- Unsolved Issues
+  - blah
 
 
-
-
-Names: Have a separate section (or page) for each group member and clearly explain your contribution to the project
-
-
-## Known Issues (if any)
 Issues: We encountered multiple bugs in our code, some more persistent than others. We successfully isolated all but one bug. We had an issue in our state machine, that would revert to a null state due
 Possible Solutions: For each of the issues, try to identify a possible solution
 
