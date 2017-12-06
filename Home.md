@@ -27,8 +27,7 @@ We worked as a team throughout the entirety of the project, with meetings on cam
 
 - Unsolved Issues
   - We have one recurring bug in our code that we believe is related to inherent issues with default asynchronous resets on the FSM, as detailed by a user on the forum "Xilinx.com". We have several asynchronous aspects to our design, such as the FSM changing states based on flipping a switch to enter a user's binary conversion guess. 
-    - Possible Solutions
-      - One possible way we have determined we could solve this issue if we understood it more is to utilize flip flops in order to store the state of the enter guess switch. That way, we could have the machine check for an entered guess every one or two seconds, instead of constantly waiting for the switch to be flipped. This would allow us to get rid of the asynchronous aspect of the design, and hopefully stop the program from moving into a null state where the only remedy is to reset the entire game.
+    - One possible solution we have determined that would solve this issue is utilizing flip flops in order to store the state of the enter guess switch. That way, we could have the machine check for an entered guess every one or two seconds, instead of constantly waiting for the switch to be flipped. This would allow us to get rid of the asynchronous aspect of the design, and hopefully stop the program from moving into a null state where the only remedy is to reset the entire game.
 
 ## Intellectual Property
 IP: What is your IP in all of your code? Highlight the code that you have written from scratch
