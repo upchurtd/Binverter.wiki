@@ -18,7 +18,7 @@ The state machine and counters used in our VHDL code are our original work, and 
 **Separate hardware blocks into different sections (or pages)**
 
 ## Contributions
-Tyler's and I's project was written in tandem, in bi-weekly meetings on campus. In total, we contributed 60 hours to the project design and implementation. Tyler and I shared the responsibility of code troubleshooting and research. Tyler had the main role of writing the code, while I was responsible for gameplay design and layout, and we shared the more tedious code-writing. Of course, Gerry O'Brien contributed to our code as well by writing the LCD function source code used in our project.
+We worked as a team throughout the entirety of the project, with meetings on campus twice a week. In total, we contributed 60 hours to the project design and implementation. We shared the responsibility of code troubleshooting and research. Tyler had the main role of writing the code, while Evan was responsible for gameplay design and layout, and we shared the more tedious code-writing. Of course, Gerry O'Brien contributed to our code as well by writing the LCD function source code used in our project.
 
 
 
