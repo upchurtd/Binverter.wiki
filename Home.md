@@ -31,8 +31,12 @@ We worked as a team throughout the entirety of the project, with meetings on cam
     - For demonstration and game-navigation purposes, we encoded keys 3 and 2 to jump to specific states. At any point in the game, a player can use keys 3 and 2 to jump to level 11 and level 21, respectively. If a bug is encountered, a player can use these keys to jump to the nearest level that the bug occurred. The player can also use the keys to practice specific number systems, such as decimal, octal, or hexadecimal. These keys are also helpful for demonstration purposes, allowing the presenters to showcase the entire project without tediously completing all the levels.
 
 ## Intellectual Property
-IP: What is your IP in all of your code? Highlight the code that you have written from scratch
-Merits: Identify code/help you received from another student in the class. Mention the student's first and last name. 
+As we have discussed previously, we utilized code from Gerry O’Brien’s website in order to get a functional LCD. He created a sort of FSM that writes to the LCD screen, so we simply took our previously-written FSM and inserted it into his code to get it to work. We modified the entity of the project to initialize the switches, buttons, and LEDs that we used for input and output. As well, we modified the architecture of the project to initialize our FSM levels and the character strings that we used to output information about each state to the LCD screen. We included a section for initializing each character string for each state, where we hard-coded ASCII-encoded messages to appear to the player. We inserted the core structure of the game (our FSM) into one of Gerry's processes so we could enable the use of the LCD. Our project works as a standalone if we utilize 7-segment displays, but we decided to incorporate Gerry's code for a more sophisticated player interface.
+
+We have included a pdf file in our repository that highlights our intellectual property. The link can be found below.
+
+https://github.com/upchurtd/Binverter/blob/master/Binverter/Binverter%20Intellectual%20Property.pdf
+
 
 ## Conclusion
 In conclusion, our project BINVERTER! required a lot of time, effort, and research to complete. We iterated this project through multiple iterations, altering code structure and cycling outputs to achieve the final version. The original version of the game used the hex outputs on the board, and wasn't capable of generating words. Our final version uses the LCD integrated into the FPGA to display level states as well as instructions and game specifications.
