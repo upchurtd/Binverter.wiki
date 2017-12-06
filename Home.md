@@ -5,13 +5,12 @@ Our project "BINVERTER" is a learning game written in VHDL and implemented on an
 
 To implement this game, we wrote code for a finite state machine with 37 distinct states. Inputs for playing include switches 0 through 13 (representing 14 binary bits to use for conversion), switch 14 for entering the input response, switch 15 for entering the game from the reset state, switch 16 for resetting the game to the reset state, and switch 17 for enabling the LCD display. Game outputs are displayed on the FPGA, using the integrated LCD monitor and colored LEDs.
 
-A detailed set of instructions for playing the game can be found in the Appendix at the end of this page 
+A detailed set of instructions for playing the game can be found in the Appendix at the end of this page.
 
-
-60+ hours of labor in total
 ## Design 
 
-Our project is coded in VHDL and is a finite state machine with 37 distinct states. The finite state machine has a 50 MHz clock, and the states are excited either by cycles of the clock or by a switch input from the player. Each state is encoded with character arrays used by the LCD code to display the current state, including the current level, life count, and number to be converted for that particular level. Each level state is also coded with the required input values to move to the next level. The player input from a switch excites the state machine and references the 14 bit input from switch 13 through 0 to the coded required inputs. If the inputs match the coded requirements for that particular state, a celebratory state is entered, and the state includes a 3 second counter that displays " CONGRATULATIONS! NEXT LEVEL" on the LCD. The state to follow would be the higher adjacent level. If the player's inputs do not match the state's coded requirements, the state excites to a failure state on a 10 second counter, before reentering the previous level state for the player to try again. The game makes use of boolean flags to track the lives, and these flags indicate which character array is written to the LCD. The flags are also encoded, once it reaches 0, to take the game to a "game-lost" state before resetting the game.The game is completed by cycling through all 30 level-states and by reaching the "game won" state.
+Our project is coded in VHDL and is a finite state machine with 37 distinct states. The finite state machine has a 50 MHz clock, and the states are excited either by cycles of the clock or by an asynchronous switch input from the player. Each state is encoded with character arrays used by the LCD code to display the current state, including the current level, life count, and number to be converted for that particular level. Each level state is also coded with the required input values to move to the next level. The player input from a switch excites the state machine and compares the 14 bit input from switch 13 through 0 to the coded required inputs to check for accuracy. If the inputs match the coded requirements for that particular state, a celebratory state is entered, and the state includes a 3 second counter that displays "CONGRATULATIONS! NEXT LEVEL" on the LCD. The machine then progresses to the logical next level. If the player's inputs do not match the state's coded requirements, the state excites to a failure state on a 10 second counter, before reentering the previous level state for the player to try again. The game makes use of an integer flag to track the lives, and this flag helps indicate which character array is written to the LCD. The integer counter is also encoded so that once it reaches 0, it takes the game to a "game-lost" state before resetting the game. The game is completed by cycling through all 30 level-states and by reaching the "game won" state.
+
 The state machine and counters used in our VHDL code are our original work, and we adapted this original code into a piece of code written by Gerry O'Brien, whose original purpose was to display distinct LCD messages dependent on combinational logic with switches. Although our final code involves a highly modified version, we originally took the code from his website. We have included in our final repository a copy of our code, with highlighted sections indicating which pieces are our intellectual property, and which are Mr. O'Brien's.
 
 **Explain your design - Include a top level block diagram**
@@ -51,9 +50,6 @@ Referenced Gerry O'Brien's work for entire working of LCD Display
 ## Appendix
 Binverter Game Instructions
   - https://github.com/upchurtd/Binverter/blob/master/BINVERTER%20instructions.docx
-
-
-
 
 ## Notes: 
 -	If a player loses all 3 lives before completing the game, the player must reset the game and restart from level 1.
