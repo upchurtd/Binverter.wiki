@@ -49,7 +49,8 @@ Referenced Gerry O'Brien's work for entire working of LCD Display
 - O'Brien, G. (2015, 03 26). Gerry's LCD Display related Projects. Retrieved from Digital-Circuity.com: http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
 
 ## Appendix
-https://github.com/upchurtd/Binverter/blob/master/BINVERTER%20instructions.docx
+Binverter Game Instructions
+  - https://github.com/upchurtd/Binverter/blob/master/BINVERTER%20instructions.docx
 
 
 
