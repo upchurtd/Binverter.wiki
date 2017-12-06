@@ -39,7 +39,7 @@ In conclusion, our project BINVERTER! required a lot of time, effort, and resear
 
 ## References
 Referenced Gerry O'Brien's work for entire working of LCD Display
-O'Brien, G. (2015, 03 26). Gerry's LCD Display related Projects. Retrieved from Digital-Circuity.com: http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
+- O'Brien, G. (2015, 03 26). Gerry's LCD Display related Projects. Retrieved from Digital-Circuity.com: http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
 
 
 
