@@ -38,6 +38,11 @@ Merits: Identify code/help you received from another student in the class. Menti
 In conclusion, our project BINVERTER! required a lot of time, effort, and research to complete. We iterated this project through multiple iterations, altering code structure and cycling outputs to achieve the final version. The original version of the game used the hex outputs on the board, and wasn't capable of generating words. Our final version uses the LCD integrated into the FPGA to display level states as well as instructions and game specifications.
 
 ## References
+Referenced Gerry O'Brien's work for entire working of LCD Display
+O'Brien, G. (2015, 03 26). Gerry's LCD Display related Projects. Retrieved from Digital-Circuity.com: http://www.digital-circuitry.com/Projects_LCD_DISPLAYS.htm
+
+
+
 
 ## Notes: 
 -	If a player loses all 3 lives before completing the game, the player must reset the game and restart from level 1.
